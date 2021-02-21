@@ -1,0 +1,1 @@
+*This has been moved in-tree to [Docs/telemetry.md](https://github.com/mozilla-mobile/firefox-ios/blob/master/Docs/telemetry.md)*
